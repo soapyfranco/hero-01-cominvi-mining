@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>COMINVI — Your Trusted Partner in Underground Mining</title>
+  <meta name="description" content="Specialist underground mining development, shaft sinking, mechanized excavation, and subterranean engineering." />
+  <meta name="theme-color" content="#0b1018" />
+  <meta property="og:title" content="COMINVI — Underground Mining Hero" />
+  <meta property="og:description" content="Expanding center 1px outlined frame revealing a full-viewport midnight underground mining cavern, headlight mist simulation, and interactive capability thumbnails." />
+  <meta property="og:type" content="website" />
+  <link rel="preload" as="image" href="./assets/mining-cavern.jpg" fetchpriority="high" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Full-Viewport Expanding Frame Hero -->
+  <header class="hero-stage" id="top" aria-label="COMINVI Underground Mining Hero">
+    <!-- Clipped Scene unveiled from center rectangle -->
+    <div class="hero-viewport" id="heroViewport">
+      <div class="hero-media-wrap" id="heroMediaWrap">
+        <img
+          src="./assets/mining-cavern.jpg"
+          alt="Underground mining haul truck with bright LED headlights inside a deep midnight rock cavern"
+          class="hero-bg-image"
+          fetchpriority="high" width="1920" height="1080" />
+        <canvas id="mistCanvas" class="hero-mist-canvas" aria-hidden="true"></canvas>
+        <div class="hero-vignette" aria-hidden="true"></div>
+      </div>
+
+      <!-- Top Navigation Bar -->
+      <nav class="top-nav" id="topNav" aria-label="Primary Navigation">
+        <a href="#top" class="brand-link" id="brandReplayLink" title="COMINVI Home">
+          <span class="brand-emblem" aria-hidden="true">
+            <svg viewBox="0 0 20 20" width="15" height="15" fill="none">
+              <rect x="1" y="1" width="18" height="18" fill="#FFFFFF" />
+              <path d="M5 14.5L10 5.5L15 14.5H12.1L10 10.6L7.9 14.5H5Z" fill="#0D131C" />
+            </svg>
+          </span>
+          <span class="brand-text" data-content="brandName">COMINVI</span>
+        </a>
+
+        <div class="nav-right">
+          <button
+            type="button"
+            class="menu-trigger"
+            id="menuTrigger"
+            aria-expanded="false"
+            aria-controls="navDrawer"
+          >
+            <span class="menu-label" data-content="menuLabel">Menu</span>
+            <span class="menu-circle" aria-hidden="true">
+              <span class="menu-bars"></span>
+            </span>
+          </button>
+        </div>
+      </nav>
+
+      <!-- Main Hero Content Layer -->
+      <div class="hero-content">
+        <h1 class="hero-headline" id="heroHeadline">
+          <span class="headline-line" data-content="headlineLine1">Your trusted partner</span>
+          <span class="headline-line" data-content="headlineLine2">in underground mining</span>
+        </h1>
+
+        <!-- Telemetry Callout positioned by haul truck headlights -->
+        <div class="telemetry-callout" id="telemetryCallout" aria-label="Excavation milestone">
+          <span class="telemetry-dot" aria-hidden="true"></span>
+          <div class="telemetry-copy">
+            <span class="telemetry-eyebrow" data-content="telemetryLabel">OVER TIME</span>
+            <span class="telemetry-metric" id="telemetryMetric" data-content="telemetryValue">+ 1,000,000 LINEAR METERS</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom-Right Thumbnail Feature Cards -->
+      <div class="hero-thumbs" id="heroThumbs" role="group" aria-label="Featured Capabilities">
+        <button type="button" class="thumb-card" data-spotlight="services" aria-haspopup="dialog">
+          <div class="thumb-image-wrap">
+            <img src="./assets/thumb-services.jpg" alt="Underground miner inspecting rock tunnel with LED helmet lamp" width="720" height="540" />
+          </div>
+          <div class="thumb-caption">
+            <span class="thumb-title" data-content="thumb1Title">OUR SERVICES</span>
+            <span class="thumb-arrow" aria-hidden="true">&#9656;</span>
+          </div>
+        </button>
+
+        <button type="button" class="thumb-card" data-spotlight="technology" aria-haspopup="dialog">
+          <div class="thumb-image-wrap">
+            <img src="./assets/thumb-technology.jpg" alt="Mining specialist wearing protective orange-gold safety helmet and visor" width="720" height="540" />
+          </div>
+          <div class="thumb-caption">
+            <span class="thumb-title" data-content="thumb2Title">TECHNOLOGY</span>
+            <span class="thumb-arrow" aria-hidden="true">&#9656;</span>
+          </div>
+        </button>
+      </div>
+    </div>
+
+    <!-- Synchronized Expanding Outlined Center Box & Wordmark -->
+    <div class="expanding-frame-outline" id="expandingOutline" aria-hidden="true">
+      <span class="preloader-wordmark" id="preloaderWordmark">COMINVI</span>
+    </div>
+  </header>
+
+  <!-- Slide-Over Navigation Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="nav-drawer" id="navDrawer" aria-label="Site Menu" aria-hidden="true">
+    <div class="drawer-header">
+      <span class="drawer-brand">COMINVI</span>
+      <button type="button" class="drawer-close" id="drawerClose" aria-label="Close Menu">&times;</button>
+    </div>
+    <ul class="drawer-links">
+      <li><a href="#services" class="drawer-nav-link"><span>01</span> Our Services</a></li>
+      <li><a href="#technology" class="drawer-nav-link"><span>02</span> Fleet &amp; Technology</a></li>
+      <li><a href="#metrics" class="drawer-nav-link"><span>03</span> Track Record &amp; Safety</a></li>
+      <li><a href="#contact" class="drawer-nav-link"><span>04</span> Partner With Us</a></li>
+    </ul>
+    <div class="drawer-footer">
+      <button type="button" class="replay-btn" id="replayIntroBtn">Replay Expanding Intro</button>
+      <p class="drawer-meta">25+ years advancing subterranean development &amp; mechanized mine infrastructure.</p>
+    </div>
+  </aside>
+
+  <!-- Spotlight Detail Modal for Bottom-Right Thumbnails -->
+  <div class="spotlight-modal" id="spotlightModal" role="dialog" aria-modal="true" aria-labelledby="spotlightTitle" hidden>
+    <div class="spotlight-card">
+      <button type="button" class="spotlight-close" id="spotlightClose" aria-label="Close detail">&times;</button>
+      <div class="spotlight-media">
+        <img id="spotlightImg" src="./assets/thumb-services.jpg" alt="" width="720" height="540" />
+      </div>
+      <div class="spotlight-body">
+        <span class="spotlight-tag" id="spotlightTag">CAPABILITY SPOTLIGHT</span>
+        <h2 id="spotlightTitle">Horizontal &amp; Vertical Mine Development</h2>
+        <p id="spotlightDesc"></p>
+        <ul class="spotlight-specs" id="spotlightSpecs"></ul>
+        <div class="spotlight-actions">
+          <a href="#services" class="btn-primary" id="spotlightJumpBtn">Explore Full Section</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Below-the-Fold Editable Sections -->
+  <main class="page-sections">
+    <section class="section-grid" id="services">
+      <div class="section-header">
+        <span class="eyebrow">01 / OUR SERVICES</span>
+        <h2>Full-cycle subterranean development engineered for deep-level reliability.</h2>
+      </div>
+      <div class="cards-row">
+        <article class="info-card">
+          <h3>Ramp &amp; Drift Excavation</h3>
+          <p>High-advance mechanized jumbo drilling, rock bolting, and shotcrete ground support across complex hard-rock formations.</p>
+          <span class="card-stat">4,800+ m / month peak advance</span>
+        </article>
+        <article class="info-card">
+          <h3>Production &amp; Haulage</h3>
+          <p>Precision long-hole stoping, tele-remote LHD mucking, and low-emission subterranean haulage fleet operations.</p>
+          <span class="card-stat">99.2% fleet availability</span>
+        </article>
+        <article class="info-card">
+          <h3>Ventilation &amp; Raise Boring</h3>
+          <p>Primary fresh-air raises, ore passes, and subterranean crusher chambers built to zero-harm engineering standards.</p>
+          <span class="card-stat">ISO 45001 certified operations</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-split" id="technology">
+      <div class="split-media">
+        <img src="./assets/thumb-technology.jpg" alt="Mining safety and telemetry operator" loading="lazy" width="720" height="540" decoding="async" />
+      </div>
+      <div class="split-copy">
+        <span class="eyebrow">02 / FLEET &amp; TECHNOLOGY</span>
+        <h2>Telemetry-guided machinery and zero-harm subterranean safety systems.</h2>
+        <p>Every heading operates with real-time LiDAR cavity scanning, collision-avoidance proximity radar, and automated ventilation-on-demand controls from surface dispatch centers.</p>
+        <div class="metrics-inline" id="metrics">
+          <div>
+            <strong>+1,000,000</strong>
+            <span>Linear meters excavated</span>
+          </div>
+          <div>
+            <strong>180+</strong>
+            <span>Heavy subterranean units</span>
+          </div>
+          <div>
+            <strong>24/7</strong>
+            <span>Real-time mine telemetry</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-cta" id="contact">
+      <div>
+        <span class="eyebrow">03 / PROJECT INQUIRIES</span>
+        <h2>Ready to mobilize for your next underground development program?</h2>
+      </div>
+      <form class="inquiry-form" id="inquiryForm">
+        <input type="email" name="email" placeholder="Corporate email address" required aria-label="Corporate email address" />
+        <button type="submit" class="btn-primary">Request Tender Briefing</button>
+        <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
